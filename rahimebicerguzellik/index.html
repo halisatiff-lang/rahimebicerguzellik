@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAHİME BİÇER GÜZELLİK SALONU</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:linear-gradient(135deg,#fdf8f2,#fff5f7,#fdf2f8);color:#292524;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,.serif{font-family:Georgia,serif}
+.hidden{display:none!important}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.anim-1{animation:fadeUp .7s ease forwards}
+.anim-2{animation:fadeUp .7s ease .15s forwards;opacity:0}
+.float-logo{animation:floatY 4.5s ease-in-out infinite}
+.reveal{opacity:0;transform:translateY(26px);transition:all .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+nav{background:rgba(255,255,255,.95);backdrop-filter:blur(10px);position:sticky;top:0;z-index:50;border-bottom:1px solid #ead8c7}
+.nav-in{max-width:1120px;margin:0 auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-sm{width:46px;height:46px;border-radius:50%;overflow:hidden;box-shadow:0 4px 10px rgba(166,124,82,.25);flex-shrink:0}
+.nav-links{display:flex;align-items:center;gap:18px}
+.nav-links a.lnk{text-decoration:none;color:#57534e;font-size:14px;font-weight:600}
+@media(max-width:700px){.nav-links a.lnk{display:none}}
+.btn-main{background:linear-gradient(to right,#e11d48,#ec4899,#d4a373);color:#fff;text-decoration:none;padding:13px 28px;border-radius:50px;font-weight:700;font-size:14px;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 20px rgba(225,29,72,.24);transition:.3s}
+.btn-sec{background:#fff;color:#be123c;text-decoration:none;padding:13px 28px;border-radius:50px;font-weight:700;font-size:14px;border:1px solid #e6ccb2;cursor:pointer}
+.hero{position:relative;background:linear-gradient(135deg,#fdf8f2,#f6ebe0,#ffe4e6);padding:75px 20px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.26;pointer-events:none}
+.hero-in{position:relative;z-index:1;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}
+@media(max-width:850px){.hero-in{grid-template-columns:1fr;text-align:center}.hero-btns{justify-content:center}}
+.badge{display:inline-block;padding:6px 16px;border-radius:50px;background:rgba(255,255,255,.92);color:#a67c52;border:1px solid #e6ccb2;font-size:12px;font-weight:700;letter-spacing:1.5px;margin-bottom:16px}
+.hero h1{font-size:44px;color:#1c1917;line-height:1.18;margin-bottom:18px}
+.gold{background:linear-gradient(to right,#be185d,#b08968);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-style:italic}
+.hero p{color:#44403c;font-size:16.5px;line-height:1.6;margin-bottom:28px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.medallion{width:300px;height:300px;margin:0 auto;border-radius:50%;box-shadow:0 22px 45px rgba(166,124,82,.28),0 0 0 10px rgba(255,255,255,.7);overflow:hidden;background:#f5ebe0}
+.strip{background:linear-gradient(to right,#7f1d1d,#9f1239,#92400e);color:#fff;padding:22px 20px}
+.strip-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center}
+@media(max-width:700px){.strip-in{grid-template-columns:1fr}}
+.strip strong{display:block;font-size:20px;font-family:Georgia,serif;color:#fde68a}
+.strip span{font-size:13px;opacity:.9}
+.sec{max-width:1120px;margin:0 auto;padding:68px 20px}
+.sec-hd{text-align:center;margin-bottom:42px}
+.sec-hd span{color:#a67c52;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+.sec-hd h2{font-size:34px;color:#1c1917;margin:6px 0 10px}
+.bar{width:75px;height:4px;background:linear-gradient(to right,#e11d48,#d4a373);margin:0 auto;border-radius:4px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #f3e5d8;box-shadow:0 8px 22px rgba(0,0,0,.04);transition:.3s;display:flex;flex-direction:column;justify-content:space-between}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 34px rgba(166,124,82,.18)}
+.card-img{height:190px;position:relative;overflow:hidden;background:#f6ebe0}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-tag{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.92);padding:5px 12px;border-radius:50px;font-size:13px;font-weight:700;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+.card-bd{padding:22px;flex-grow:1;display:flex;flex-direction:column;justify-content:space-between}
+.card h3{font-size:20px;margin-bottom:8px;color:#1c1917}
+.card p{font-size:14px;color:#78716c;line-height:1.55;margin-bottom:16px}
+.card-ft{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid #f5f5f4}
+.price{padding:5px 14px;border-radius:50px;font-weight:700;font-size:14px}
+
+.gal-wrap{background:#fff;padding:65px 20px;border-top:1px solid #f3e5d8;border-bottom:1px solid #f3e5d8}
+.gal-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:850px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.gal-grid{grid-template-columns:1fr}}
+.gal-card{position:relative;height:260px;border-radius:20px;overflow:hidden;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.gal-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gal-card:hover img{transform:scale(1.08)}
+.gal-cap{position:absolute;inset:0;background:linear-gradient(to top,rgba(28,25,23,.82),transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff}
+
+.rev-card{background:#fff;padding:24px;border-radius:20px;border:1px solid #f3e5d8;box-shadow:0 6px 18px rgba(166,124,82,.05)}
+.rev-form-box{max-width:620px;margin:32px auto 0;background:#fff;padding:28px;border-radius:24px;border:1px solid #ead8c7}
+.ig-banner{max-width:820px;margin:0 auto;background:#fff;border:1px solid #f3e5d8;border-radius:26px;padding:34px 28px;text-align:center;box-shadow:0 12px 30px rgba(166,124,82,.08)}
+.faq-box{max-width:760px;margin:0 auto}
+.faq{background:#fff;border:1px solid #f3e5d8;border-radius:15px;margin-bottom:12px}
+.faq button{width:100%;background:none;border:none;padding:18px 20px;text-align:left;font-size:15px;font-weight:700;color:#1c1917;cursor:pointer;display:flex;justify-content:space-between}
+.faq div{padding:0 20px 18px;font-size:14px;color:#57534e;line-height:1.6;display:none}
+.faq.open div{display:block}
+.book-sec{background:linear-gradient(to bottom,rgba(246,235,224,.55),rgba(255,228,230,.5));padding:70px 20px;border-top:1px solid #ead8c7}
+.book-box{max-width:520px;margin:0 auto;background:#fff;padding:36px;border-radius:26px;border:1px solid #ead8c7;box-shadow:0 20px 40px rgba(166,124,82,.12)}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:13px;font-weight:700;margin-bottom:5px;color:#44403c}
+.fc{width:100%;padding:12px 14px;border-radius:12px;border:1px solid #e6ccb2;background:#fdfaf7;font-size:14px;outline:none;font-family:inherit}
+.row-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok-msg{margin-top:14px;padding:13px;border-radius:12px;background:#10b981;color:#fff;text-align:center;font-size:14px;font-weight:600}
+.soc-bar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border-radius:50px;text-decoration:none;font-size:13px;font-weight:700;color:#fff}
+.wa-float{position:fixed;bottom:20px;right:20px;z-index:90;background:#25d366;color:#fff;text-decoration:none;padding:13px 18px;border-radius:50px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;box-shadow:0 8px 22px rgba(37,211,102,.4)}
+footer{background:linear-gradient(to right,#1c1917,#4c0519,#1c1917);color:#fecdd3;text-align:center;padding:40px 20px 26px;margin-top:auto}
+.adm-link{margin-top:18px;background:rgba(255,255,255,.07);border:1px solid rgba(254,205,211,.2);color:rgba(254,205,211,.7);padding:6px 14px;border-radius:20px;font-size:11px;cursor:pointer}
+.adm-wrap{max-width:1120px;margin:0 auto;padding:30px 20px;width:100%}
+.adm-hd{background:#fff;padding:22px;border-radius:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:24px}
+.st-card{padding:22px;border-radius:18px;color:#fff}
+.st-val{font-size:30px;font-weight:700;margin-top:8px}
+.adm-grid{display:grid;grid-template-columns:2fr 1fr;gap:22px}
+@media(max-width:850px){.adm-grid{grid-template-columns:1fr}}
+.box{background:#fff;padding:22px;border-radius:18px;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th{text-align:left;font-size:12px;color:#e11d48;background:#fff1f2;padding:10px}
+td{padding:12px 10px;border-bottom:1px solid #f5f5f4;font-size:13.5px}
+.b-ok{background:#10b981;color:#fff;border:none;padding:5px 10px;border-radius:7px;cursor:pointer;font-size:12px;font-weight:600}
+.b-no{background:#ffe4e6;color:#e11d48;border:none;padding:5px 9px;border-radius:7px;cursor:pointer;font-size:12px}
+.t-row{display:flex;justify-content:space-between;align-items:center;padding:10px;border-radius:10px;margin-bottom:8px}
+.modal{position:fixed;inset:0;background:rgba(28,25,23,.65);display:flex;align-items:center;justify-content:center;z-index:100;padding:20px}
+.m-box{background:#fff;padding:28px;border-radius:22px;max-width:360px;width:100%;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="nav-in"><a href="#" class="brand"><div class="logo-sm" id="lNav"></div><div><div class="serif" style="font-size:20px;font-weight:700;color:#1c1917">RAHİME BİÇER</div><div style="font-size:10px;font-weight:700;color:#a67c52;letter-spacing:2px">GÜZELLİK • BAKIM • İLHAM</div></div></a><div class="nav-links"><a href="#hizmetler" class="lnk">Hizmetler</a><a href="#galeri" class="lnk">Atmosferimiz</a><a href="#yorumlar" class="lnk">Yorumlar</a><a href="#randevu" class="btn-main" style="padding:9px 20px">Randevu Al ✨</a></div></div></nav>
+<div id="clientView">
+<header class="hero">
+<img id="heroBgImg" alt="" class="hero-bg">
+<div class="hero-in">
+<div><span class="badge anim-1">✨ GÜZELLİĞİNİZE IŞILTI KATIN ✨</span><h1 class="anim-2">Kendinizi Şımartmanın <br><span class="gold">En Zarif ve Renkli Hali</span></h1><p class="anim-2">Uzman kadromuz, sıcak atmosferimiz ve son teknoloji cihazlarımızla cilt bakımından lazer epilasyona kadar tüm güzellik ritüellerinizde yanınızdayız.</p><div class="hero-btns anim-2"><a href="#randevu" class="btn-main">📅 Hemen Randevu Oluştur</a><a href="#hizmetler" class="btn-sec">Hizmetleri İncele</a></div></div>
+<div class="anim-2"><div class="medallion float-logo" id="lHero"></div></div>
+</div>
+</header>
+<div class="strip"><div class="strip-in"><div><strong>%100 Steril</strong><span>Tek Kullanımlık & Hijyenik Ekipmanlar</span></div><div><strong>Son Teknoloji</strong><span>Yeni Nesil Cilt & Lazer Cihazları</span></div><div><strong>Kişiye Özel</strong><span>Cilt Tipinize Uygun Uzman Analizi</span></div></div></div>
+<section id="hizmetler" class="sec reveal"><div class="sec-hd"><span>Özel Bakım Menümüz</span><h2>Hizmetlerimiz</h2><div class="bar"></div></div><div id="srvGrid" class="grid-3"></div></section>
+<section id="galeri" class="gal-wrap reveal"><div class="sec-hd"><span>Estetik & Konfor</span><h2>Salonumuzdan Kareler & Bakım Ritüelleri</h2><div class="bar"></div></div><div id="galGrid" class="gal-grid"></div></section>
+<section id="yorumlar" class="sec reveal">
+<div class="sec-hd"><span>Gerçek Misafir Deneyimleri</span><h2>Müşteri Yorumları</h2><div class="bar"></div></div>
+<div id="pubReviews" class="grid-3"></div>
+<div class="rev-form-box">
+<h3 style="font-size:21px;text-align:center;margin-bottom:6px">Deneyiminizi Paylaşın ✨</h3>
+<p style="font-size:13px;color:#78716c;text-align:center;margin-bottom:18px">Salonumuzda aldığınız hizmet hakkındaki görüşlerinizi bizimle paylaşabilirsiniz.</p>
+<form id="revForm">
+<div class="row-2">
+<div class="fg"><label>Adınız</label><input type="text" id="rName" class="fc" required placeholder="Örn: Selin K."></div>
+<div class="fg"><label>Puanınız</label><select id="rStar" class="fc"><option value="★★★★★">★★★★★ (5 Yıldız)</option><option value="★★★★☆">★★★★☆ (4 Yıldız)</option><option value="★★★☆☆">★★★☆☆ (3 Yıldız)</option></select></div>
+</div>
+<div class="fg"><label>Aldığınız Hizmet</label><input type="text" id="rSrv" class="fc" required placeholder="Örn: Cilt Bakımı, Buz Lazer..."></div>
+<div class="fg"><label>Yorumunuz</label><textarea id="rText" class="fc" rows="3" required placeholder="Memnuniyetinizi yazın..."></textarea></div>
+<button type="submit" id="rBtn" class="btn-main" style="width:100%;justify-content:center">Yorumu Gönder 💬</button>
+</form>
+<div id="rOk" class="ok-msg hidden">✅ Teşekkürler! Yorumunuz yönetici onayından sonra sayfada yayınlanacaktır.</div>
+</div>
+</section>
+<section id="instagram" class="sec reveal" style="padding-top:10px"><div class="ig-banner"><span style="color:#a67c52;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px">Gerçek Sonuçlar & Güncel Paylaşımlar</span><h2 style="font-size:30px;color:#1c1917;margin:8px 0 12px">Uygulamalarımızı Instagram'da İnceleyin</h2><p style="font-size:14.5px;color:#57534e;max-width:560px;margin:0 auto 22px;line-height:1.6">Salonumuzda gerçekleştirdiğimiz gerçek bakım uygulamalarını, öncesi-sonrası sonuçlarını ve kampanyalarımızı resmi Instagram hesabımızdan takip edebilirsiniz.</p><a id="igBannerBtn" target="_blank" class="btn-main" style="background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)">📸 @rahimebicerguzelliksalonu</a></div></section>
+<section id="sss" class="sec reveal" style="padding-top:10px"><div class="sec-hd"><span>Merak Edilenler</span><h2>Sıkça Sorulan Sorular</h2><div class="bar"></div></div><div class="faq-box"><div class="faq"><button onclick="this.parentElement.classList.toggle('open')"><span>Buz lazer epilasyona gelmeden önce nelere dikkat etmeliyim?</span><span>+</span></button><div>Seansınızdan 1 gün önce uygulama bölgesini jilet ile kısaltmanız yeterlidir. Öncesinde kökten alma işlemleri yapılmamalıdır.</div></div><div class="faq"><button onclick="this.parentElement.classList.toggle('open')"><span>Randevu saatimi değiştirmem gerekirse ne yapmalıyım?</span><span>+</span></button><div>Randevu saatinizden en az 4 saat önce WhatsApp veya telefon üzerinden bize ulaşarak saatinizi kolayca güncelleyebilirsiniz.</div></div></div></section>
+<section id="randevu" class="book-sec reveal"><div class="book-box"><div style="text-align:center;margin-bottom:22px"><div style="width:54px;height:54px;margin:0 auto 10px;border-radius:50%;overflow:hidden" id="lForm"></div><h2 style="font-size:26px;margin-bottom:4px">Online Randevu Al</h2><p style="font-size:13.5px;color:#78716c">Size özel zaman dilimini seçin, güzellik yolculuğunuz başlasın.</p></div><form id="bookForm"><div class="fg"><label>Adınız Soyadınız</label><input type="text" id="cName" class="fc" required placeholder="Örn: Ayşe Yılmaz"></div><div class="fg"><label>Telefon Numaranız</label><input type="tel" id="cPhone" class="fc" required placeholder="05XX XXX XX XX"></div><div class="fg"><label>Almak İstediğiniz Hizmet</label><select id="sSel" class="fc" required></select></div><div class="row-2"><div class="fg"><label>Tarih</label><input type="date" id="bDate" class="fc" required></div><div class="fg"><label>Saat</label><select id="bTime" class="fc"><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:30</option><option>14:30</option><option>15:30</option><option>16:30</option><option>17:30</option></select></div></div><button type="submit" id="subBtn" class="btn-main" style="width:100%;justify-content:center;margin-top:8px">Randevuyu Onayla ✨</button></form><div id="okBox" class="ok-msg hidden">✅ Randevunuz başarıyla oluşturuldu! Sizi heyecanla bekliyoruz.</div><div style="text-align:center;margin-top:18px;padding-top:14px;border-top:1px dashed #e6ccb2"><a id="waForm" target="_blank" style="color:#059669;font-weight:700;font-size:14px;text-decoration:none">💬 WhatsApp Hattı: 0534 302 99 22</a></div></div></section>
+<footer><div style="width:60px;height:60px;margin:0 auto 10px;border-radius:50%;overflow:hidden" id="lFoot"></div><div class="serif" style="color:#fff;font-size:21px;font-weight:700;margin-bottom:5px">RAHİME BİÇER GÜZELLİK SALONU</div><p style="font-size:13px;opacity:.85">Adana • Güzellik • Bakım • İlham • © 2026</p><div class="soc-bar"><a id="waFoot" target="_blank" class="pill" style="background:#25d366">💬 WhatsApp</a><a id="igFoot" target="_blank" class="pill" style="background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)">📸 @rahimebicerguzelliksalonu</a><a href="tel:+905343029922" class="pill" style="background:rgba(255,255,255,.15)">📞 0534 302 99 22</a></div><div><button onclick="openAdm()" class="adm-link">🔒 Personel &amp; Yönetim Girişi</button></div></footer>
+<a id="waFloat" target="_blank" class="wa-float">💬 <span>WhatsApp</span></a>
+</div>
+<div id="adminView" class="adm-wrap hidden"><div class="adm-hd"><div><h1 style="font-size:26px">İşletme & Kasa Paneli</h1><p style="font-size:13px;color:#78716c">Bulut Senkronizasyonlu Yönetim</p></div><button onclick="logoutAdm()" class="btn-sec" style="padding:9px 16px;font-size:13px">← Siteye Dön</button></div><div class="stats"><div class="st-card" style="background:#10b981"><div>Toplam Gelir 📈</div><div id="tInc" class="st-val">0 ₺</div></div><div class="st-card" style="background:#f43f5e"><div>Toplam Gider 📉</div><div id="tExp" class="st-val">0 ₺</div></div><div class="st-card" style="background:#f59e0b"><div>Net Kâr 💰</div><div id="tNet" class="st-val">0 ₺</div></div></div><div class="adm-grid"><div><div class="box"><h3>📅 Gelen Randevular</h3><div style="overflow-x:auto"><table><thead><tr><th>Müşteri</th><th>Hizmet</th><th>Tarih</th><th>İşlem</th></tr></thead><tbody id="appTbl"></tbody></table></div></div><div class="box"><h3>💬 Müşteri Yorumları (Onay & Silme)</h3><div style="overflow-x:auto"><table><thead><tr><th>Müşteri</th><th>Yorum</th><th>Durum / İşlem</th></tr></thead><tbody id="revTbl"></tbody></table></div></div></div><div><div class="box"><h3 style="margin-bottom:12px">➕ Kasa Hareketi</h3><form id="finForm"><div class="fg"><select id="tType" class="fc"><option value="expense">🔴 Gider (-)</option><option value="income">🟢 Ekstra Gelir (+)</option></select></div><div class="fg"><input type="text" id="tDesc" class="fc" required placeholder="Açıklama"></div><div class="fg"><input type="number" id="tAmt" class="fc" required min="1" placeholder="Tutar (₺)"></div><button type="submit" class="btn-main" style="width:100%;justify-content:center">Kaydet</button></form></div><div class="box"><h3 style="margin-bottom:10px">Son Hareketler</h3><div id="tList" style="max-height:240px;overflow-y:auto"></div></div></div></div></div>
+<div id="loginModal" class="modal hidden"><div class="m-box"><h3 style="font-size:21px;margin-bottom:8px">Yönetici Girişi</h3><input type="password" id="pInp" class="fc" placeholder="••••••••" style="text-align:center;font-size:18px;letter-spacing:3px;margin-bottom:14px"><div style="display:flex;gap:10px;justify-content:center"><button onclick="closeAdm()" class="btn-sec" style="padding:9px 18px">İptal</button><button onclick="checkAdm()" class="btn-main" style="padding:9px 20px">Giriş</button></div></div></div>
+<script>
+(function(){const p="https://",u=[p,"images.","unsplash",".com/"].join(""),q="?auto=format&fit=crop&w=800&q=80",m=encodeURIComponent("Merhaba Rahime Biçer Güzellik Salonu, bilgi ve randevu almak istiyorum.");const wa=[p,"wa",".me/","905343029922","?text=",m].join("");const ig=[p,"www.","instagram",".com/","rahimebicerguzelliksalonu/"].join("");document.getElementById("waFloat").href=wa;document.getElementById("waFoot").href=wa;document.getElementById("waForm").href=wa;document.getElementById("igFoot").href=ig;document.getElementById("igBannerBtn").href=ig;const hb=document.getElementById("heroBgImg");hb.src="dukkan.jpg";hb.onerror=function(){this.onerror=null;this.src=u+"photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1400&q=80"};window.imgBase=u;window.imgQ=q})();
+function logoSVG(txt){const t=txt?'<text x="200" y="290" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="33" fill="#8b6543">Rahime Biçer</text><text x="200" y="322" text-anchor="middle" font-family="sans-serif" font-size="9.5" font-weight="600" letter-spacing="3.5" fill="#7c5b3e">GÜZELLİK • BAKIM • İLHAM</text>':'';return '<svg viewBox="0 0 400 400" width="100%" height="100%"><circle cx="200" cy="200" r="198" fill="#f5e6d7"/><circle cx="200" cy="200" r="165" fill="none" stroke="#b88b61" stroke-width="2.5"/><g stroke="#9d734d" fill="#dfc0a2" stroke-width="1.5"><path d="M92,248 Q75,195 85,135" fill="none" stroke-width="2"/><path d="M85,135 C75,118 82,102 92,96 C95,112 92,126 85,135 Z"/><path d="M81,162 C62,150 56,134 62,120 C75,132 80,148 81,162 Z"/><path d="M80,196 C58,186 50,170 55,155 C70,166 77,182 80,196 Z"/><path d="M85,228 C64,220 55,205 60,190 C74,200 82,214 85,228 Z"/></g><text x="162" y="242" text-anchor="middle" font-family="Georgia,serif" font-size="138" font-weight="bold" fill="#b88b61">R</text><text x="255" y="242" text-anchor="middle" font-family="Georgia,serif" font-size="138" font-weight="bold" fill="#b88b61">B</text><path d="M214,154 C205,166 205,176 211,184 L204,193 L211,197 C209,202 211,206 210,210 C208,215 212,219 216,222 L216,242 L224,242 L224,154 Z" fill="#f5e6d7"/>'+t+'</svg>'}
+["lNav","lForm","lFoot"].forEach(function(i){document.getElementById(i).innerHTML=logoSVG(false)});document.getElementById("lHero").innerHTML=logoSVG(true);
+function onScr(){const h=window.innerHeight*.88;document.querySelectorAll(".reveal").forEach(function(e){if(e.getBoundingClientRect().top<h)e.classList.add("visible")})}
+window.addEventListener("scroll",onScr);onScr();
+const srvs=[{id:1,name:"Profesyonel Cilt Bakımı",price:1200,em:"🧖‍♀️",bg:"#ffe4e6",cl:"#e11d48",pic:"photo-1570172619644-dfd03ed5d881",desc:"Derinlemesine gözenek temizliği, altın maske ve yoğun nem terapisi."},{id:2,name:"Buz Lazer Epilasyon",price:2500,em:"❄️",bg:"#e0f2fe",cl:"#0284c7",pic:"photo-1515377905703-c4788e51af15",desc:"Acısız, soğutma başlıklı son teknoloji cihazlarla pürüzsüz sonuçlar."},{id:3,name:"Protez Tırnak & Kalıcı Oje",price:850,em:"💅",bg:"#fae8ff",cl:"#c026d3",pic:"photo-1604654894610-df63bc536371",desc:"Özel tasarım nail art, dayanıklı jel güçlendirme ve spa manikür."},{id:4,name:"İpek Kirpik & Lifting",price:750,em:"👁️",bg:"#f6ebe0",cl:"#8b6543",pic:"photo-1583001931096-959e9a1a6223",desc:"Doğal ve etkileyici bakışlar için keratin kirpik bakımı."},{id:5,name:"Kalıcı Makyaj (Microblading)",price:3000,em:"✨",bg:"#fce7f3",cl:"#db2777",pic:"photo-1522337660859-02fbefca4702",desc:"Altın oran ölçümüyle yüz hatlarınıza en uygun doğal kaş tasarımı."},{id:6,name:"Bölgesel İncelme & G5",price:1000,em:"🌸",bg:"#d1fae5",cl:"#059669",pic:"photo-1544161515-4ab6ce6db874",desc:"Sıkılaşma, lenf drenaj ve selülit görünümünü azaltıcı bakım."}];
+const gals=[{t:"Lüks Bakım Odaları",s:"Hijyenik ve ferah konsept",pic:"photo-1560066984-138dadb4c035"},{t:"Cilt & Nem Terapisi",s:"Doğal içerikli özel maskeler",pic:"photo-1512290923902-8a9f81dc236c"},{t:"El & Tırnak Estetiği",s:"Kişiye özel zarif dokunuşlar",pic:"photo-1632345031435-8727f6897d53"},{t:"Güzellik & Bakım Ritüeli",s:"Uzman dokunuşlarla yenilenin",pic:"photo-1487412947147-5cebf100ffc2"}];
+let ch="",oh='<option value="">Hizmet Seçiniz...</option>',gh="";
+srvs.forEach(function(s){ch+='<div class="card"><div class="card-img"><img src="'+window.imgBase+s.pic+window.imgQ+'" alt="'+s.name+'"><span class="card-tag" style="color:'+s.cl+'">'+s.em+' '+s.price+' ₺</span></div><div class="card-bd"><div><h3>'+s.name+'</h3><p>'+s.desc+'</p></div><div class="card-ft"><span class="price" style="background:'+s.bg+';color:'+s.cl+'">'+s.price+' ₺</span><a href="#randevu" onclick="document.getElementById(\'sSel\').value='+s.id+'" style="color:#e11d48;text-decoration:none;font-weight:700;font-size:13px">SEÇ →</a></div></div></div>';oh+='<option value="'+s.id+'">'+s.name+' ('+s.price+' ₺)</option>'});
+gals.forEach(function(g){gh+='<div class="gal-card"><img src="'+window.imgBase+g.pic+window.imgQ+'" alt="'+g.t+'"><div class="gal-cap"><strong style="font-size:17px;font-family:Georgia,serif">'+g.t+'</strong><span style="font-size:12.5px;opacity:.9;margin-top:3px">'+g.s+'</span></div></div>'});
+document.getElementById("srvGrid").innerHTML=ch;document.getElementById("sSel").innerHTML=oh;document.getElementById("galGrid").innerHTML=gh;document.getElementById("bDate").min=new Date().toISOString().split("T")[0];
+let db=null,apps=[],txs=[],revs=[];
+function ld(u){return new Promise(function(r,j){const s=document.createElement("script");s.src=u;s.onload=r;s.onerror=j;document.head.appendChild(s)})}
+(async function(){try{const h=["https://","www.","gstatic",".com","/firebasejs/","10.8.0/"].join("");await ld(h+"firebase-app-compat.js");await ld(h+"firebase-firestore-compat.js");firebase.initializeApp({apiKey:"AIzaSyB9zpV6FWELl7rQulKh0535DZOgZg6AwzI",authDomain:["rahime-bicer-salon",".firebaseapp",".com"].join(""),projectId:"rahime-bicer-salon",storageBucket:["rahime-bicer-salon",".firebasestorage",".app"].join(""),messagingSenderId:"1077543494196",appId:"1:1077543494196:web:4c03c964ab905410832061"});db=firebase.firestore();db.collection("appointments").orderBy("createdAt","desc").onSnapshot(function(s){apps=s.docs.map(function(d){const x=d.data();x.id=d.id;return x});renderAdm()});db.collection("transactions").orderBy("createdAt","desc").onSnapshot(function(s){txs=s.docs.map(function(d){const x=d.data();x.id=d.id;return x});renderAdm()});db.collection("reviews").orderBy("createdAt","desc").onSnapshot(function(s){revs=s.docs.map(function(d){const x=d.data();x.id=d.id;return x});renderRevs();renderAdm()})}catch(e){}})();
+document.getElementById("revForm").onsubmit=async function(e){e.preventDefault();if(!db){alert("Bağlantı kuruluyor, 2 sn bekleyin.");return}const b=document.getElementById("rBtn");b.disabled=true;b.innerText="Gönderiliyor...";try{await db.collection("reviews").add({name:document.getElementById("rName").value,stars:document.getElementById("rStar").value,service:document.getElementById("rSrv").value,text:document.getElementById("rText").value,approved:false,createdAt:Date.now()});e.target.reset();const m=document.getElementById("rOk");m.classList.remove("hidden");setTimeout(function(){m.classList.add("hidden")},5000)}catch(er){alert(er.message)}finally{b.disabled=false;b.innerText="Yorumu Gönder 💬"}};
+function renderRevs(){const pub=revs.filter(function(r){return r.approved===true});const box=document.getElementById("pubReviews");box.innerHTML=pub.length===0?'<div style="grid-column:1/-1;text-align:center;color:#78716c;font-size:14px;padding:10px">Henüz onaylanmış yorum bulunmuyor. İlk yorumu aşağıdan siz bırakabilirsiniz!</div>':pub.map(function(r){return '<div class="rev-card"><div style="color:#d4a373;margin-bottom:8px;letter-spacing:2px">'+r.stars+'</div><p style="font-size:14px;color:#57534e;font-style:italic;line-height:1.6;margin-bottom:14px">"'+r.text+'"</p><div><strong style="font-size:14px;display:block">'+r.name+'</strong><small style="color:#a67c52;font-size:12px">'+r.service+'</small></div></div>'}).join("")}
+renderRevs();
+document.getElementById("bookForm").onsubmit=async function(e){e.preventDefault();if(!db){alert("Bağlantı kuruluyor, 2 sn bekleyin.");return}const s=srvs.find(function(x){return x.id==document.getElementById("sSel").value});const dt=document.getElementById("bDate").value,tm=document.getElementById("bTime").value;if(apps.some(function(a){return a.date===dt&&a.time===tm&&a.status!=="cancelled"})){alert("Bu saat dolu.");return}const b=document.getElementById("subBtn");b.disabled=true;b.innerText="Kaydediliyor...";try{await db.collection("appointments").add({name:document.getElementById("cName").value,phone:document.getElementById("cPhone").value,serviceName:s.name,price:s.price,date:dt,time:tm,status:"pending",createdAt:Date.now()});e.target.reset();const m=document.getElementById("okBox");m.classList.remove("hidden");setTimeout(function(){m.classList.add("hidden")},5000)}catch(er){alert(er.message)}finally{b.disabled=false;b.innerText="Randevuyu Onayla ✨"}};
+function openAdm(){document.getElementById("loginModal").classList.remove("hidden");document.getElementById("pInp").focus()}
+function closeAdm(){document.getElementById("loginModal").classList.add("hidden");document.getElementById("pInp").value=""}
+function checkAdm(){if(document.getElementById("pInp").value==="145353r*"){closeAdm();document.getElementById("clientView").classList.add("hidden");document.getElementById("adminView").classList.remove("hidden");renderAdm()}else alert("Hatalı şifre!")}
+document.getElementById("pInp").onkeypress=function(e){if(e.key==="Enter")checkAdm()};
+function logoutAdm(){document.getElementById("adminView").classList.add("hidden");document.getElementById("clientView").classList.remove("hidden")}
+async function doneApp(id){const a=apps.find(function(x){return x.id===id});if(a&&a.status==="pending"){await db.collection("appointments").doc(id).update({status:"completed"});await db.collection("transactions").add({type:"income",desc:"Randevu: "+a.name,amount:a.price,date:new Date().toLocaleDateString("tr-TR"),createdAt:Date.now()})}}
+async function cancApp(id){await db.collection("appointments").doc(id).update({status:"cancelled"})}
+async function appRev(id){await db.collection("reviews").doc(id).update({approved:true})}
+async function delRev(id){await db.collection("reviews").doc(id).delete()}
+document.getElementById("finForm").onsubmit=async function(e){e.preventDefault();await db.collection("transactions").add({type:document.getElementById("tType").value,desc:document.getElementById("tDesc").value,amount:parseFloat(document.getElementById("tAmt").value),date:new Date().toLocaleDateString("tr-TR"),createdAt:Date.now()});e.target.reset()};
+function renderAdm(){document.getElementById("appTbl").innerHTML=apps.length===0?'<tr><td colspan="4" style="text-align:center;padding:20px">Randevu yok.</td></tr>':apps.map(function(a){const act=a.status==="pending"?'<button onclick="doneApp(\''+a.id+'\')" class="b-ok">✓</button> <button onclick="cancApp(\''+a.id+'\')" class="b-no">✕</button>':(a.status==="completed"?'<span style="color:#059669;font-weight:700">✓ Tamam</span>':'İptal');return '<tr><td><strong>'+a.name+'</strong><br><small>'+a.phone+'</small></td><td>'+a.serviceName+' ('+a.price+'₺)</td><td>'+a.date+'<br>'+a.time+'</td><td>'+act+'</td></tr>'}).join("");document.getElementById("revTbl").innerHTML=revs.length===0?'<tr><td colspan="3" style="text-align:center;padding:20px">Henüz yorum yok.</td></tr>':revs.map(function(r){const st=r.approved?'<span style="color:#059669;font-weight:700;font-size:12px">Yayında</span> <button onclick="delRev(\''+r.id+'\')" class="b-no">Sil</button>':'<button onclick="appRev(\''+r.id+'\')" class="b-ok">✓ Yayınla</button> <button onclick="delRev(\''+r.id+'\')" class="b-no">Sil</button>';return '<tr><td><strong>'+r.name+'</strong><br><small>'+r.service+'</small></td><td>'+r.text+'</td><td>'+st+'</td></tr>'}).join("");let inc=0,exp=0;document.getElementById("tList").innerHTML=txs.map(function(t){if(t.type==="income")inc+=t.amount;else exp+=t.amount;return '<div class="t-row" style="background:'+(t.type==="income"?"#ecfdf5":"#fff1f2")+'"><div><strong>'+t.desc+'</strong><br><small>'+t.date+'</small></div><strong>'+(t.type==="income"?"+":"-")+t.amount+' ₺</strong></div>'}).join("");document.getElementById("tInc").innerText=inc.toLocaleString("tr-TR")+" ₺";document.getElementById("tExp").innerText=exp.toLocaleString("tr-TR")+" ₺";document.getElementById("tNet").innerText=(inc-exp).toLocaleString("tr-TR")+" ₺"}
+</script>
+</body>
+</html>
